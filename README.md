@@ -15,7 +15,6 @@ An AI-powered healthcare application that helps patients, elderly users, and car
 
 <p>
 
-    <img src="https://img.shields.io/badge/Open%20in-Lovable-111827?style=flat-square&logo=sparkles&logoColor=white" alt="Open in Lovable" />
   </a>
   <a href="#-live-demo--preview">
     <img src="https://img.shields.io/badge/Live%20Demo-Preview-2563EB?style=flat-square" alt="Live Demo" />
