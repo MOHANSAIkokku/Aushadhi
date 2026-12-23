@@ -8,7 +8,7 @@ An AI-powered healthcare application that helps patients, elderly users, and car
 
 <p>
   <img src="https://img.shields.io/badge/Status-Working%20Prototype-00C853?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/Built%20with-Lovable%20AI-FF4F8B?style=for-the-badge" alt="Lovable" />
+
   <img src="https://img.shields.io/badge/Stack-React%20%7C%20Vite%20%7C%20TypeScript-3178C6?style=for-the-badge" alt="Tech Stack" />
   <img src="https://img.shields.io/badge/Accessibility-Elder--Friendly-FFA000?style=for-the-badge" alt="Accessibility" />
 </p>
